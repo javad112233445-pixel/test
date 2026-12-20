@@ -81,38 +81,34 @@ main {
         width: 400px;
         height: 400px;
     }
-
     .right {
         padding: 15px;
         font-size: 15px;
-
     }
-
     #box {
         column-gap: 10px;
     }
-
 }
 
-
-@media screen and (max-width: 1024px) {
+@media screen and (max-width: 768px) {
     body {
         font-size: 14px;
-
     }
-    main{
-        width: 9px;
+    #box {
+        flex-direction: column;   
+        align-items: center;
     }
-    .parent{
+    .parent {
+        width: 100%;
+        max-width: 400px;
+        height: 350px;
         row-gap: 3px;
-
     }
-    .row{
+    .row {
         column-gap: 3px;
     }
     .right {
         padding: 12px;
         font-size: 13px;
     }
-
 }
