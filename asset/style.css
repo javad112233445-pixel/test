@@ -68,7 +68,7 @@ main {
 .right {
     /* background-color: orange; */
     color: black;
-    border: 1px solid #ccc;
+    border: 1px solid #c7c7c7;
     padding: 17px;
     display: flex;
     flex-direction: column;
@@ -79,7 +79,6 @@ main {
 @media (max-width: 480px) {
     .wrapper {
         max-width: 300px;
-        /* change this number to make it bigger or smaller */
         border-width: 10px;
     }
 
