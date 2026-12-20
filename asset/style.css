@@ -76,14 +76,20 @@ main {
 }
 
 
-@media (max-width: 480px) {
-    .wrapper {
-        max-width: 300px;
-        border-width: 10px;
+@media screen and (max-width: 1024px) {
+    .parent {
+        width: 400px;
+        height: 400px;
     }
 
-    h1 {
-        font-size: 24px;
+    .right {
+        padding: 15px;
+        font-size: 15px;
+
     }
+
+    #box {
+        column-gap: 10px;
+    }
+
 }
-
