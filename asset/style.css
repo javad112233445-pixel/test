@@ -93,3 +93,26 @@ main {
     }
 
 }
+
+
+@media screen and (max-width: 1024px) {
+    body {
+        font-size: 14px;
+
+    }
+    main{
+        width: 9px;
+    }
+    .parent{
+        row-gap: 3px;
+
+    }
+    .row{
+        column-gap: 3px;
+    }
+    .right {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+}
